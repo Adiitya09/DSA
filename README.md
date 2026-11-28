@@ -143,6 +143,7 @@ Leetcode Problems
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Adiitya09/DSA/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0148-sort-list](https://github.com/Adiitya09/DSA/tree/main/0148-sort-list/) | Medium |
 ## Merge Sort
 | Problem Name | Difficulty |
@@ -161,4 +162,8 @@ Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0372-super-pow](https://github.com/Adiitya09/DSA/tree/main/0372-super-pow/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Adiitya09/DSA/tree/main/0021-merge-two-sorted-lists/) | Easy |
 <!---LeetCode Topics End-->
