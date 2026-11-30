@@ -56,6 +56,7 @@ Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/Adiitya09/DSA/tree/main/0050-powx-n/) | Medium |
+| [0231-power-of-two](https://github.com/Adiitya09/DSA/tree/main/0231-power-of-two/) | Easy |
 | [0372-super-pow](https://github.com/Adiitya09/DSA/tree/main/0372-super-pow/) | Medium |
 | [0836-rectangle-overlap](https://github.com/Adiitya09/DSA/tree/main/0836-rectangle-overlap/) | Easy |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Adiitya09/DSA/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
@@ -99,6 +100,7 @@ Leetcode Problems
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0231-power-of-two](https://github.com/Adiitya09/DSA/tree/main/0231-power-of-two/) | Easy |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Adiitya09/DSA/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |
@@ -168,4 +170,5 @@ Leetcode Problems
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Adiitya09/DSA/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0050-powx-n](https://github.com/Adiitya09/DSA/tree/main/0050-powx-n/) | Medium |
+| [0231-power-of-two](https://github.com/Adiitya09/DSA/tree/main/0231-power-of-two/) | Easy |
 <!---LeetCode Topics End-->
