@@ -58,6 +58,7 @@ Leetcode Problems
 | [0050-powx-n](https://github.com/Adiitya09/DSA/tree/main/0050-powx-n/) | Medium |
 | [0231-power-of-two](https://github.com/Adiitya09/DSA/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/Adiitya09/DSA/tree/main/0326-power-of-three/) | Easy |
+| [0342-power-of-four](https://github.com/Adiitya09/DSA/tree/main/0342-power-of-four/) | Easy |
 | [0372-super-pow](https://github.com/Adiitya09/DSA/tree/main/0372-super-pow/) | Medium |
 | [0836-rectangle-overlap](https://github.com/Adiitya09/DSA/tree/main/0836-rectangle-overlap/) | Easy |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Adiitya09/DSA/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
@@ -102,6 +103,7 @@ Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/Adiitya09/DSA/tree/main/0231-power-of-two/) | Easy |
+| [0342-power-of-four](https://github.com/Adiitya09/DSA/tree/main/0342-power-of-four/) | Easy |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Adiitya09/DSA/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |
@@ -173,4 +175,5 @@ Leetcode Problems
 | [0050-powx-n](https://github.com/Adiitya09/DSA/tree/main/0050-powx-n/) | Medium |
 | [0231-power-of-two](https://github.com/Adiitya09/DSA/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/Adiitya09/DSA/tree/main/0326-power-of-three/) | Easy |
+| [0342-power-of-four](https://github.com/Adiitya09/DSA/tree/main/0342-power-of-four/) | Easy |
 <!---LeetCode Topics End-->
