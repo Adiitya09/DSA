@@ -8,6 +8,7 @@ Leetcode Problems
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Adiitya09/DSA/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Adiitya09/DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0136-single-number](https://github.com/Adiitya09/DSA/tree/main/0136-single-number/) | Easy |
 | [0682-baseball-game](https://github.com/Adiitya09/DSA/tree/main/0682-baseball-game/) | Easy |
 | [0724-find-pivot-index](https://github.com/Adiitya09/DSA/tree/main/0724-find-pivot-index/) | Easy |
 | [0860-lemonade-change](https://github.com/Adiitya09/DSA/tree/main/0860-lemonade-change/) | Easy |
@@ -107,6 +108,7 @@ Leetcode Problems
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0136-single-number](https://github.com/Adiitya09/DSA/tree/main/0136-single-number/) | Easy |
 | [0231-power-of-two](https://github.com/Adiitya09/DSA/tree/main/0231-power-of-two/) | Easy |
 | [0342-power-of-four](https://github.com/Adiitya09/DSA/tree/main/0342-power-of-four/) | Easy |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Adiitya09/DSA/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
