@@ -83,6 +83,7 @@ Leetcode Problems
 | [0151-reverse-words-in-a-string](https://github.com/Adiitya09/DSA/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0917-reverse-only-letters](https://github.com/Adiitya09/DSA/tree/main/0917-reverse-only-letters/) | Easy |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Adiitya09/DSA/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/Adiitya09/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Adiitya09/DSA/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Adiitya09/DSA/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Adiitya09/DSA/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
