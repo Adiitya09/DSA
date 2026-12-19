@@ -208,4 +208,8 @@ Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Adiitya09/DSA/tree/main/0292-nim-game/) | Easy |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0176-second-highest-salary](https://github.com/Adiitya09/DSA/tree/main/0176-second-highest-salary/) | Medium |
 <!---LeetCode Topics End-->
