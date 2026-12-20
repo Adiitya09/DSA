@@ -66,6 +66,7 @@ Leetcode Problems
 | [0342-power-of-four](https://github.com/Adiitya09/DSA/tree/main/0342-power-of-four/) | Easy |
 | [0372-super-pow](https://github.com/Adiitya09/DSA/tree/main/0372-super-pow/) | Medium |
 | [0412-fizz-buzz](https://github.com/Adiitya09/DSA/tree/main/0412-fizz-buzz/) | Easy |
+| [0504-base-7](https://github.com/Adiitya09/DSA/tree/main/0504-base-7/) | Easy |
 | [0836-rectangle-overlap](https://github.com/Adiitya09/DSA/tree/main/0836-rectangle-overlap/) | Easy |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Adiitya09/DSA/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [1688-count-of-matches-in-tournament](https://github.com/Adiitya09/DSA/tree/main/1688-count-of-matches-in-tournament/) | Easy |
@@ -85,6 +86,7 @@ Leetcode Problems
 | [0020-valid-parentheses](https://github.com/Adiitya09/DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/Adiitya09/DSA/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0412-fizz-buzz](https://github.com/Adiitya09/DSA/tree/main/0412-fizz-buzz/) | Easy |
+| [0504-base-7](https://github.com/Adiitya09/DSA/tree/main/0504-base-7/) | Easy |
 | [0917-reverse-only-letters](https://github.com/Adiitya09/DSA/tree/main/0917-reverse-only-letters/) | Easy |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Adiitya09/DSA/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/Adiitya09/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
