@@ -12,6 +12,7 @@ Leetcode Problems
 | [0682-baseball-game](https://github.com/Adiitya09/DSA/tree/main/0682-baseball-game/) | Easy |
 | [0724-find-pivot-index](https://github.com/Adiitya09/DSA/tree/main/0724-find-pivot-index/) | Easy |
 | [0860-lemonade-change](https://github.com/Adiitya09/DSA/tree/main/0860-lemonade-change/) | Easy |
+| [1390-four-divisors](https://github.com/Adiitya09/DSA/tree/main/1390-four-divisors/) | Medium |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Adiitya09/DSA/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/Adiitya09/DSA/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/Adiitya09/DSA/tree/main/1920-build-array-from-permutation/) | Easy |
@@ -68,6 +69,7 @@ Leetcode Problems
 | [0412-fizz-buzz](https://github.com/Adiitya09/DSA/tree/main/0412-fizz-buzz/) | Easy |
 | [0504-base-7](https://github.com/Adiitya09/DSA/tree/main/0504-base-7/) | Easy |
 | [0836-rectangle-overlap](https://github.com/Adiitya09/DSA/tree/main/0836-rectangle-overlap/) | Easy |
+| [1390-four-divisors](https://github.com/Adiitya09/DSA/tree/main/1390-four-divisors/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Adiitya09/DSA/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [1688-count-of-matches-in-tournament](https://github.com/Adiitya09/DSA/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [2485-find-the-pivot-integer](https://github.com/Adiitya09/DSA/tree/main/2485-find-the-pivot-integer/) | Easy |
@@ -214,4 +216,12 @@ Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0176-second-highest-salary](https://github.com/Adiitya09/DSA/tree/main/0176-second-highest-salary/) | Medium |
+## Prime Factorization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1390-four-divisors](https://github.com/Adiitya09/DSA/tree/main/1390-four-divisors/) | Medium |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1390-four-divisors](https://github.com/Adiitya09/DSA/tree/main/1390-four-divisors/) | Medium |
 <!---LeetCode Topics End-->
