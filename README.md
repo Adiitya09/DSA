@@ -68,6 +68,7 @@ Leetcode Problems
 | [0372-super-pow](https://github.com/Adiitya09/DSA/tree/main/0372-super-pow/) | Medium |
 | [0412-fizz-buzz](https://github.com/Adiitya09/DSA/tree/main/0412-fizz-buzz/) | Easy |
 | [0504-base-7](https://github.com/Adiitya09/DSA/tree/main/0504-base-7/) | Easy |
+| [0507-perfect-number](https://github.com/Adiitya09/DSA/tree/main/0507-perfect-number/) | Easy |
 | [0836-rectangle-overlap](https://github.com/Adiitya09/DSA/tree/main/0836-rectangle-overlap/) | Easy |
 | [1390-four-divisors](https://github.com/Adiitya09/DSA/tree/main/1390-four-divisors/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Adiitya09/DSA/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
