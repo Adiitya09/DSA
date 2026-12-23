@@ -70,6 +70,7 @@ Leetcode Problems
 | [0504-base-7](https://github.com/Adiitya09/DSA/tree/main/0504-base-7/) | Easy |
 | [0507-perfect-number](https://github.com/Adiitya09/DSA/tree/main/0507-perfect-number/) | Easy |
 | [0836-rectangle-overlap](https://github.com/Adiitya09/DSA/tree/main/0836-rectangle-overlap/) | Easy |
+| [1025-divisor-game](https://github.com/Adiitya09/DSA/tree/main/1025-divisor-game/) | Easy |
 | [1390-four-divisors](https://github.com/Adiitya09/DSA/tree/main/1390-four-divisors/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Adiitya09/DSA/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [1688-count-of-matches-in-tournament](https://github.com/Adiitya09/DSA/tree/main/1688-count-of-matches-in-tournament/) | Easy |
@@ -109,6 +110,7 @@ Leetcode Problems
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1025-divisor-game](https://github.com/Adiitya09/DSA/tree/main/1025-divisor-game/) | Easy |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Adiitya09/DSA/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -197,6 +199,7 @@ Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Adiitya09/DSA/tree/main/0292-nim-game/) | Easy |
+| [1025-divisor-game](https://github.com/Adiitya09/DSA/tree/main/1025-divisor-game/) | Easy |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -205,6 +208,7 @@ Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Adiitya09/DSA/tree/main/0292-nim-game/) | Easy |
+| [1025-divisor-game](https://github.com/Adiitya09/DSA/tree/main/1025-divisor-game/) | Easy |
 ## Nim Game
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -213,6 +217,7 @@ Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Adiitya09/DSA/tree/main/0292-nim-game/) | Easy |
+| [1025-divisor-game](https://github.com/Adiitya09/DSA/tree/main/1025-divisor-game/) | Easy |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
