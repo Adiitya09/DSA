@@ -74,6 +74,7 @@ Leetcode Problems
 | [1390-four-divisors](https://github.com/Adiitya09/DSA/tree/main/1390-four-divisors/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Adiitya09/DSA/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [1688-count-of-matches-in-tournament](https://github.com/Adiitya09/DSA/tree/main/1688-count-of-matches-in-tournament/) | Easy |
+| [1952-three-divisors](https://github.com/Adiitya09/DSA/tree/main/1952-three-divisors/) | Easy |
 | [2485-find-the-pivot-integer](https://github.com/Adiitya09/DSA/tree/main/2485-find-the-pivot-integer/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Adiitya09/DSA/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Adiitya09/DSA/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
@@ -115,6 +116,7 @@ Leetcode Problems
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1952-three-divisors](https://github.com/Adiitya09/DSA/tree/main/1952-three-divisors/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Adiitya09/DSA/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Adiitya09/DSA/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 ## Bit Manipulation
@@ -226,8 +228,14 @@ Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1390-four-divisors](https://github.com/Adiitya09/DSA/tree/main/1390-four-divisors/) | Medium |
+| [1952-three-divisors](https://github.com/Adiitya09/DSA/tree/main/1952-three-divisors/) | Easy |
 ## Sieve Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1390-four-divisors](https://github.com/Adiitya09/DSA/tree/main/1390-four-divisors/) | Medium |
+| [1952-three-divisors](https://github.com/Adiitya09/DSA/tree/main/1952-three-divisors/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1952-three-divisors](https://github.com/Adiitya09/DSA/tree/main/1952-three-divisors/) | Easy |
 <!---LeetCode Topics End-->
